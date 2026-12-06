@@ -1,0 +1,41 @@
+import { buildDogRig, BuiltDogRig } from './buildDogRig';
+
+export function createShihTzuModel(): BuiltDogRig {
+  return buildDogRig({
+    id: 'shih-tzu',
+    sheenColor: '#FFF0E2',
+    muzzleColor: '#F2EAE0',
+    chinColor: '#F2EAE0',
+    chestColor: '#F2EAE0',
+    pawColor: '#EDE2D5',
+    thighColor: '#C8A27A',
+    earColor: '#C8A27A',
+    innerEarColor: '#D6B69C',
+    eyelidColor: '#C8A27A',
+    noseColor: '#473128',
+    bandanaColor: '#DE8E99',
+    bandanaPawColor: '#BC6C77',
+    smileMode: 'closed_smile',
+    earStyle: 'feathered_drop',
+    tailStyle: 'plume_up',
+    headWidthScale: 1.12,
+    headHeightScale: 0.96,
+    torsoWidthScale: 1.0,
+    legHeightScale: 0.92,
+    topknot: true,
+    topknotBandColor: '#E59AA6',
+    mustacheTufts: true,
+    pawFeathering: true,
+    textures: {
+      pattern: 'shih_tzu',
+      baseColor: '#C8A27A',
+      lightColor: '#D9B792',
+      darkColor: '#A67E56',
+      blazeColor: '#F2EAE0',
+      accentColor: '#E59AA6',
+      bandanaColor: '#DE8E99',
+      eyeIrisColor: '#362119',
+      strandColors: ['#E2C4A2', '#A8825C', '#F4EDE4'],
+    },
+  });
+}

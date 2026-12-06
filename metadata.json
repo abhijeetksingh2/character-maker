@@ -1,0 +1,6 @@
+{
+  "name": "Whisker Studio",
+  "description": "A serene kitten sanctuary, breed showcase, and interactive companion nursery featuring seven hand-raised feline breeds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

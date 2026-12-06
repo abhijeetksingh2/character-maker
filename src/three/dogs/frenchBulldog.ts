@@ -1,0 +1,42 @@
+import { buildDogRig, BuiltDogRig } from './buildDogRig';
+
+export function createFrenchBulldogModel(): BuiltDogRig {
+  return buildDogRig({
+    id: 'french-bulldog',
+    sheenColor: '#F5DFCA',
+    muzzleColor: '#4A4343',
+    chinColor: '#4A4343',
+    chestColor: '#DFC1A4',
+    pawColor: '#D7B595',
+    thighColor: '#D2AE8D',
+    earColor: '#D7B595',
+    innerEarColor: '#DEB4A8',
+    eyelidColor: '#D2AE8D',
+    noseColor: '#383232',
+    bandanaColor: '#D9A546',
+    bandanaPawColor: '#B5832B',
+    smileMode: 'frenchie_pout',
+    earStyle: 'bat_upright',
+    tailStyle: 'bobtail',
+    headWidthScale: 1.14,
+    headHeightScale: 0.96,
+    muzzleLengthScale: 0.86,
+    muzzleWidthScale: 1.28,
+    torsoWidthScale: 1.08,
+    legHeightScale: 0.92,
+    browFolds: true,
+    frenchiePinkLip: true,
+    textures: {
+      pattern: 'frenchie',
+      baseColor: '#D7B595',
+      lightColor: '#E3C6A9',
+      darkColor: '#B99270',
+      blazeColor: '#E9D3BC',
+      accentColor: '#4A4343',
+      bandanaColor: '#D9A546',
+      eyeIrisColor: '#34221B',
+      strandColors: ['#E2C6AB', '#B8906E'],
+      smoothCoat: true,
+    },
+  });
+}

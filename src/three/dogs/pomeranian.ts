@@ -1,0 +1,40 @@
+import { buildDogRig, BuiltDogRig } from './buildDogRig';
+
+export function createPomeranianModel(): BuiltDogRig {
+  return buildDogRig({
+    id: 'pomeranian',
+    sheenColor: '#FFD6AE',
+    muzzleColor: '#F3D5B6',
+    chinColor: '#F1CFAF',
+    chestColor: '#EC9A52',
+    pawColor: '#E8934A',
+    thighColor: '#DE853D',
+    earColor: '#E28A42',
+    innerEarColor: '#E49F8A',
+    eyelidColor: '#E28A42',
+    noseColor: '#4A332A',
+    bandanaColor: '#879BD9',
+    bandanaPawColor: '#697DC2',
+    smileMode: 'open_tongue',
+    earStyle: 'pom_perky',
+    tailStyle: 'plume_up',
+    headWidthScale: 1.18,
+    headHeightScale: 0.96,
+    muzzleWidthScale: 0.95,
+    torsoWidthScale: 1.05,
+    legHeightScale: 0.92,
+    fluffRuff: true,
+    browDotsColor: '#ECC49A',
+    textures: {
+      pattern: 'pomeranian',
+      baseColor: '#E28A42',
+      lightColor: '#F0A45E',
+      darkColor: '#BF6C2A',
+      blazeColor: '#F3D5B6',
+      accentColor: '#ECC49A',
+      bandanaColor: '#879BD9',
+      eyeIrisColor: '#4D2B1D',
+      strandColors: ['#F7B97E', '#C9702B', '#E58E47'],
+    },
+  });
+}

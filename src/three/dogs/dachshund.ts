@@ -1,0 +1,41 @@
+import { buildDogRig, BuiltDogRig } from './buildDogRig';
+
+export function createDachshundModel(): BuiltDogRig {
+  return buildDogRig({
+    id: 'dachshund',
+    sheenColor: '#C87C5D',
+    muzzleColor: '#833E24',
+    chinColor: '#7B3920',
+    chestColor: '#833E24',
+    pawColor: '#7A3820',
+    thighColor: '#7A3820',
+    earColor: '#833E24',
+    innerEarColor: '#692E18',
+    eyelidColor: '#833E24',
+    noseColor: '#3B241C',
+    bandanaColor: '#34466B',
+    bandanaPawColor: '#22314F',
+    smileMode: 'closed_smile',
+    earStyle: 'smooth_floppy',
+    tailStyle: 'tapered_hound',
+    headWidthScale: 0.94,
+    headHeightScale: 0.95,
+    muzzleLengthScale: 1.52,
+    muzzleWidthScale: 0.86,
+    torsoWidthScale: 0.94,
+    torsoStretchZ: 1.24,
+    legHeightScale: 0.78,
+    textures: {
+      pattern: 'dachshund',
+      baseColor: '#833E24',
+      lightColor: '#9A4D2F',
+      darkColor: '#652B16',
+      blazeColor: '#8F462A',
+      accentColor: '#652B16',
+      bandanaColor: '#34466B',
+      eyeIrisColor: '#2F1B14',
+      strandColors: ['#9B5135', '#682C17'],
+      smoothCoat: true,
+    },
+  });
+}
